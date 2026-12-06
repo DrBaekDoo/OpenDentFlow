@@ -34,5 +34,5 @@ Modern dentistry increasingly relies on digital workflows—from intraoral scann
 
 ```bash
 # Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/OpenDentFlow.git
+git clone[https://github.com/DrBaekDoo/OpenDentFlow.git](https://github.com/DrBaekDoo/OpenDentFlow.git)
 cd OpenDentFlow

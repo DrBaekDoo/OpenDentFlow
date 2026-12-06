@@ -1,1 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
 
+[project]
+name = "opendentflow"
+version = "0.1.0"
+description = "An open-source toolkit for streamlining in-clinic digital dental workflows."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Do Hyun Baek", email = "your-email@example.com" }
+]
+keywords = ["dentistry", "cad-cam", "stl", "dicom", "digital-dentistry", "prosthodontics"]
+
+[project.urls]
+Homepage = "https://github.com/DrBaekDoo/OpenDentFlow"
+Issues = "https://github.com/DrBaekDoo/OpenDentFlow/issues"
